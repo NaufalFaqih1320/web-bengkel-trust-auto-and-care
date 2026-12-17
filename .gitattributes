@@ -1,0 +1,2 @@
+# Normal Git handling for all files
+* -filter -diff -merge text=auto
